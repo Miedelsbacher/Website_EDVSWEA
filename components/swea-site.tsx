@@ -352,7 +352,10 @@ function KIStudioExamples() {
             {kiGalleryImages.map((example) => (
               <li key={example.src}>
                 <figure className="overflow-hidden rounded-2xl border border-area-border bg-area-surface shadow-sm">
-                  <Image alt={example.alt} className="h-auto w-full" height={example.height} loading="lazy" sizes="(max-width: 639px) 100vw, 50vw" src={example.src} width={example.width} />
+                  <div className="relative">
+                    <Image alt={example.alt} className="h-auto w-full" height={example.height} loading="lazy" sizes="(max-width: 639px) 100vw, 50vw" src={example.src} width={example.width} />
+                    <span className="absolute left-3 top-3 rounded-full border border-area-border bg-area-surface/95 px-3 py-1 text-xs font-semibold text-area-deep">KI-generiert</span>
+                  </div>
                   <figcaption className="p-4 text-sm font-semibold leading-6 text-area-deep">{example.caption}</figcaption>
                 </figure>
               </li>
