@@ -287,19 +287,18 @@ function KIStudioServices() {
 
 const kiGalleryImages = [
   {
-    src: "/swea/medien/ki-beispiel-1.jpeg",
-    alt: "Digitale Illustration eines lächelnden Mannes als weihnachtlicher Elf im verschneiten Wald",
-    caption: "Ein persönliches Elfenporträt",
+    src: "/swea/medien/ki-feuerwerk-neujahr.png",
+    width: 1152,
+    height: 864,
+    alt: "Mann zündet an Silvester auf einer Wiese Feuerwerk vor einer beleuchteten Ortschaft",
+    caption: "Silvester mit Feuerwerk",
   },
   {
-    src: "/swea/medien/ki-beispiel-2.jpeg",
-    alt: "Digitale Illustration eines grünen, zotteligen Wesens mit Weihnachtsmütze neben einem festlich geschmückten Baum",
-    caption: "Ein augenzwinkerndes Motiv",
-  },
-  {
-    src: "/swea/medien/ki-beispiel-3.jpeg",
-    alt: "Digitale Illustration eines Weihnachtsmanns, der Geschenke vor einem geschmückten Baum und Kamin ablegt",
-    caption: "Ein festlicher Moment als Bildidee",
+    src: "/swea/medien/ki-ritter-drache.png",
+    width: 896,
+    height: 1152,
+    alt: "Mann in mittelalterlicher Rüstung berührt einen großen Drachen in einer felsigen Fantasy-Landschaft",
+    caption: "Ein Ritter und sein Drache",
   },
 ]
 
@@ -355,13 +354,11 @@ function KIStudioExamples() {
 
         <section aria-labelledby="ki-beispiele-bilder" id="beispiele-bilder">
           <ExampleCategoryHeading icon={ImageIcon} id="ki-beispiele-bilder" label="Bilder &amp; Grafiken" title="Digitale Bilder &amp; Grafiken" />
-          <ul aria-label="Beispiele für individuell gestaltete Motive" className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul aria-label="Beispiele für individuell gestaltete Motive" className="grid gap-5 sm:grid-cols-2">
             {kiGalleryImages.map((example) => (
               <li key={example.src}>
                 <figure className="overflow-hidden rounded-2xl border border-area-border bg-area-surface shadow-sm">
-                  <div className="relative aspect-[3/4] bg-area-subtle">
-                    <Image alt={example.alt} className="object-cover" fill loading="lazy" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" src={example.src} />
-                  </div>
+                  <Image alt={example.alt} className="h-auto w-full" height={example.height} loading="lazy" sizes="(max-width: 639px) 100vw, 50vw" src={example.src} width={example.width} />
                   <figcaption className="p-4 text-sm font-semibold leading-6 text-area-deep">{example.caption}</figcaption>
                 </figure>
               </li>
