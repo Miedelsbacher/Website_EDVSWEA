@@ -42,14 +42,17 @@ export function AIExamplesCarousel({ examples, title }: { examples: CarouselExam
                   Dein Browser unterstützt dieses Video nicht.
                 </video>
               ) : (
-                <Image
-                  alt={activeExample.alt}
-                  fill
-                  loading="lazy"
-                  sizes="(max-width: 700px) 88vw, 850px"
-                  unoptimized
-                  src={activeExample.src}
-                />
+                <>
+                  <Image
+                    alt={activeExample.alt}
+                    fill
+                    loading="lazy"
+                    sizes="(max-width: 700px) 88vw, 850px"
+                    unoptimized
+                    src={activeExample.src}
+                  />
+                  <span className="absolute left-3 top-3 z-10 rounded-full border border-area-border bg-area-surface/95 px-3 py-1 text-xs font-semibold text-area-deep">KI-generiert</span>
+                </>
               )}
             </div>
             <figcaption>{activeExample.caption}</figcaption>
