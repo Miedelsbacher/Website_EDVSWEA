@@ -315,12 +315,6 @@ const kiVideoExamples = [
     alt: "Beispiel eines personalisierten Videoclips",
     caption: "Schokoladen-Ausflug",
   },
-  {
-    src: "/swea/medien/ki-video.mp4",
-    poster: "/swea/ai-examples/ki-studio-example-video-poster.webp",
-    alt: "Beispielvideo mit weihnachtlichem Motiv",
-    caption: "Beispielvideo aus dem KI-Studio",
-  },
   ...aiExampleVideos,
 ]
 
